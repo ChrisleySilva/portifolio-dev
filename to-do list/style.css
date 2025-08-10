@@ -1,0 +1,137 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    letter-spacing: 1px;
+}
+
+:root {
+    --color-bg: #121212; /* Fundo principal */
+    --fundo-todo: #cfcfcf;
+    --fundo-input: #fff;
+    --fundo-btnremove: #920d0d;
+    --color-bg-alt: #1e1e1e; /* Fundo secundário */
+    --color-text: #f5f5f5; /* Texto principal */
+    --color-text-alt: #cccccc; /* Texto secundário */
+    --color-border: #333333; /* Bordas */
+    --color-accent: #0d6efd; /* Azul destaque */
+    --color-accent-hover: #0b5ed7;
+}
+
+body {
+    height: 100vh;
+    background-color: var(--color-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.container {
+    background-color: var(--fundo-todo);
+    color: var(--color-bg-alt);
+    padding: 7rem 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 9px;
+    text-align: center;
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    margin: 10px;
+    padding: 0.2rem 0;
+    text-align: center;
+    color: var(--color-text);
+    background-color: var(--color-accent);
+    transition: 0.5s ease;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+input {
+    padding: 0.4rem 0;
+    transition: 0.5s ease;
+    padding: 10px;
+    border-radius: 2px;
+    background-color: var(--fundo-input);
+    border: none;
+}
+
+h2 {
+    margin-bottom: 3rem;
+}
+
+#btnSwitchTheme {
+    background-color: var(--color-accent);
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: ease 0.5s;
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+}
+
+button {
+    background-color: var(--color-accent);
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: ease 0.5s;
+}
+
+input:hover {
+    background-color: var(--color-text);
+    padding: 13px;
+}
+
+button:hover {
+    background-color: var(--color-accent-hover);
+}
+
+#btnSwitchTheme:hover {
+    background-color: var(--color-text);
+    color: var(--color-bg);
+}
+
+li:hover {
+    padding: 0.3rem 0;
+    background-color: var(--color-accent-hover);
+    cursor: pointer;
+}
+
+.btn-remove {
+    margin-left: 10px;
+    margin-right: 5px;
+    padding: 0.6rem 0;
+    z-index: 10;
+    display: flex;
+    justify-content: end;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-remove:hover {
+    background-color: var(--fundo-btnremove);
+}

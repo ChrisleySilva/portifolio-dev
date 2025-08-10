@@ -48,6 +48,12 @@ a:hover {
     transition: all 0.4s;
 }
 
+li:hover {
+    cursor: pointer;
+    color: var(--cor-texto);
+    transition: 0.7s all;
+}
+
 .cta-button {
     color: var(--cor-texto);
     background-color: #f00;
